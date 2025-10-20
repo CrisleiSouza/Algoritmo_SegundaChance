@@ -1,0 +1,33 @@
+package model.estrutura;
+
+public class No<T> {
+	private String endereco;
+	private boolean bitR;
+	private No<T> proximo;
+	
+	public No(T endereco) {
+		this.proximo = null;
+		this.endereco = endereco;
+	}
+	
+	public T getEndereco() {
+		return this.endereco;
+	}
+	public void setEndereco(T endereco) {
+		this.endereco = endereco;
+	}
+	
+	public No<T> getProximo() {
+		return proximo;
+	}
+	public void setProximo(No<T> proximo) {
+		this.proximo = proximo;
+	}
+	
+	public boolean getBitR() {
+		return this.bitR;
+	}
+	public void referenciar(boolean bitR) {
+		this.bitR = bitR;
+	}
+}
